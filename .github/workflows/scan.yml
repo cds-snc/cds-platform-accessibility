@@ -1,0 +1,59 @@
+name: Scan public pages
+
+# Signed-in pages need an interactive 2FA login, so scheduled scans cover public pages only.
+
+on:
+  schedule:
+    - cron: "0 10 * * 1" # Mondays 10:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write # commit the new scan file
+      actions: write # trigger the Pages deploy
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run scan -- --public-only
+
+      # Don't publish a scan where a whole product failed (e.g. the runner was blocked or a site was down).
+      - name: Check every product has scanned pages
+        run: |
+          file=$(ls data/scans/*.json | sort | tail -n 1)
+          jq '.products | map_values([.pages[] | .status] | group_by(.) | map({(.[0]): length}) | add)' "$file"
+          jq -e '[.products[] | [.pages[] | select(.status == "ok")] | length] | all(. > 0)' "$file" > /dev/null \
+            || { echo "::error::A product has no successfully scanned pages. Not committing $file."; exit 1; }
+
+      - run: npm test
+      - run: npm run build
+
+      - name: Commit scan results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scans
+          git commit -m "Scheduled public accessibility scan"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      # Pushes made with GITHUB_TOKEN don't trigger other workflows, so start the deploy explicitly.
+      - name: Deploy dashboard
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
