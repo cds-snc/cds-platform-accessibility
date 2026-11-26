@@ -10,6 +10,7 @@ import {
   statusFor,
   summarizeProduct,
   wcagCriteria,
+  withCarriedAuthPages,
 } from "../scripts/lib/metrics.mjs";
 import { cleanTitle, isSitemapIndex, parseLocs, samplePages, sitemapPages } from "../scripts/lib/sitemap.mjs";
 import { redactTargets, resolvePageUrl } from "../scripts/lib/config.mjs";
@@ -108,6 +109,21 @@ test("buildTrend carries forward products missing from a scan", () => {
   const t = buildTrend(scans, ["a", "b"]);
   assert.deepEqual(t[1].scores, { a: 90, b: 100 });
   assert.equal(t[1].overall, 95);
+});
+
+test("withCarriedAuthPages fills public-only scans with the last full scan's signed-in pages", () => {
+  const authPage = page("signed-in", 70, [], { auth: true });
+  const scans = withCarriedAuthPages(
+    [
+      { scannedAt: "2026-10-01", config: { publicOnly: false }, products: { a: { pages: [page("x", 80), authPage] } } },
+      { scannedAt: "2026-11-01", config: { publicOnly: true }, products: { a: { pages: [page("x", 90)] }, b: { pages: [page("y", 100)] } } },
+    ],
+    ["a", "b"],
+  );
+  assert.equal(scans[0].products.a.pages[1].scannedAt, undefined);
+  assert.deepEqual(scans[1].products.a.pages.map((p) => [p.name, p.scannedAt]), [["x", undefined], ["signed-in", "2026-10-01"]]);
+  assert.deepEqual(scans[1].products.b.pages.map((p) => p.name), ["y"]);
+  assert.equal(buildTrend(scans, ["a"])[1].scores.a, 80);
 });
 
 test("sharedViolations finds rules failing in more than one product", () => {

@@ -83,7 +83,7 @@ Scan files are published, so `npm run scan` replaces the Notify service and temp
 
 Every push to `main` runs [`.github/workflows/pages.yml`](.github/workflows/pages.yml), which runs the unit tests, builds the site from the committed `data/` and deploys `dist/` to GitHub Pages.
 
-[`.github/workflows/scan.yml`](.github/workflows/scan.yml) runs `npm run scan -- --public-only` every Monday at 10:00 UTC, and can also be started by hand from the Actions tab. It commits the new `data/scans/` file to `main` and then starts the Pages deploy. It doesn't commit anything if any product ends up with no successfully scanned pages (for example, if a site blocks the runner). Signed-in pages aren't scanned in CI, so the dashboard shows only public pages until someone runs a full scan locally.
+[`.github/workflows/scan.yml`](.github/workflows/scan.yml) runs `npm run scan -- --public-only` every Monday at 10:00 UTC, and can also be started by hand from the Actions tab. It commits the new `data/scans/` file to `main` and then starts the Pages deploy. It doesn't commit anything if any product ends up with no successfully scanned pages (for example, if a site blocks the runner). Signed-in pages aren't scanned in CI. Instead, the dashboard fills them in from the most recent full scan and shows the date each one was scanned.
 
 To refresh signed-in pages or `data/github-issues.json`, run `npm run login` and `npm run refresh` locally, then commit the changes in `data/`.
 

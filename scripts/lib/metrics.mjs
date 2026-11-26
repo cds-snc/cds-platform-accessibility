@@ -157,6 +157,28 @@ export function issueMetrics(issues, now = new Date(), quarterCount = 4) {
   };
 }
 
+// Public-only scans (e.g. the scheduled GitHub Action) skip signed-in pages. Fill them in from the
+// most recent full scan of each product, keeping the date each carried page was actually scanned.
+export function withCarriedAuthPages(scans, productIds) {
+  const lastAuthPages = {};
+  return scans.map((scan) => {
+    if (!scan.config?.publicOnly) {
+      for (const id of productIds) {
+        const pages = scan.products?.[id]?.pages;
+        if (pages) lastAuthPages[id] = pages.filter((p) => p.auth).map((p) => ({ ...p, scannedAt: scan.scannedAt }));
+      }
+      return scan;
+    }
+    const products = Object.fromEntries(
+      Object.entries(scan.products ?? {}).map(([id, product]) => [
+        id,
+        { ...product, pages: [...product.pages, ...(lastAuthPages[id] ?? [])] },
+      ]),
+    );
+    return { ...scan, products };
+  });
+}
+
 // Score history per product. Products missing from a scan carry forward their last known score.
 export function buildTrend(scans, productIds) {
   const last = {};

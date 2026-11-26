@@ -21,6 +21,7 @@ import {
   sharedViolations,
   statusFor,
   summarizeProduct,
+  withCarriedAuthPages,
 } from "./lib/metrics.mjs";
 import { STRINGS, formatDate, formatMonthYear, formatNumber, formatPct, formatShortDate, quarterLabel } from "./lib/i18n.mjs";
 import { loadPractices } from "./lib/practices.mjs";
@@ -39,7 +40,7 @@ const SERIES_STYLES = [
 
 const config = loadConfig();
 const productIds = config.products.map((p) => p.id);
-const scans = listScanFiles().map((f) => readJson(f));
+const scans = withCarriedAuthPages(listScanFiles().map((f) => readJson(f)), productIds);
 const latest = latestProductScans(scans, productIds);
 const github = readJson(GITHUB_PATH, null);
 const now = new Date();
@@ -446,7 +447,9 @@ function productPage(lang, productId) {
   const pageRows = pages.map(
     (p) => html`<tr>
       <th scope="row">${scannedPageLink(p, lang)}</th>
-      <td>${p.auth ? t.signedIn : t.public}</td>
+      <td>${p.auth ? t.signedIn : t.public}${
+        p.scannedAt ? html`<br><small class="muted">${t.scannedOn(formatDate(p.scannedAt, lang))}</small>` : ""
+      }</td>
       <td>${p.lang.toUpperCase()}</td>
       <td class="num">${pageResultCell(p, t, lang)}</td>
       <td class="num">${p.status === "ok" ? formatNumber(p.lighthouse?.score, lang) : "–"}</td>
