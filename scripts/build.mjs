@@ -580,21 +580,21 @@ function methodologyPage(lang) {
     lang === "en"
       ? html`
     <gcds-heading tag="h2">What we measure</gcds-heading>
-    <ul>
+    <ul class="prose-list">
       <li><strong>Automated WCAG 2.2 AA score.</strong> Each page is tested with <a href="https://github.com/dequelabs/axe-core">axe-core</a>, using rules tagged <code>${tags}</code>. The page score is the percentage of applicable rules that pass: passing rules ÷ (passing + failing rules). A product's score is the average of its page scores. The platform score is the average of the three product scores. Rules axe cannot decide ("needs review") are not counted.</li>
       <li><strong>Lighthouse accessibility.</strong> Google Lighthouse's accessibility category (0–100) for the same pages. It is weighted differently from the axe score and shown as a second opinion.</li>
       <li><strong>GitHub issues.</strong> Issues with each product's accessibility label. Open counts at the end of a quarter come from each issue's opened and closed dates.</li>
     </ul>
     <gcds-heading tag="h2">Status</gcds-heading>
-    <ul>
+    <ul class="prose-list">
       <li>${statusBadge("on-track", t)}: automated score of ${formatPct(th.onTrack, lang)} or higher</li>
       <li>${statusBadge("needs-work", t)}: ${formatPct(th.needsWork, lang)} to below ${formatPct(th.onTrack, lang)}</li>
       <li>${statusBadge("at-risk", t)}: below ${formatPct(th.needsWork, lang)}</li>
     </ul>
     <gcds-heading tag="h2">Pages tested</gcds-heading>
-    <p>Each product has a list of public pages, plus signed-in pages for GC Forms and GC Notify, in <code>config/products.json</code>. GC Design System pages are a fixed random sample of the current pages in its sitemap (archived versioned docs are excluded), split evenly between English and French. Signed-in pages are scanned in production using a session saved by a person who signs in themselves (<code>npm run login</code>). The scanner only loads pages. It never clicks, submits, sends or publishes.</p>
+    <gcds-text>Each product has a list of public pages, plus signed-in pages for GC Forms and GC Notify, in <code>config/products.json</code>. GC Design System pages are a fixed random sample of the current pages in its sitemap (archived versioned docs are excluded), split evenly between English and French. Signed-in pages are scanned in production using a session saved by a person who signs in themselves (<code>npm run login</code>). The scanner only loads pages. It never clicks, submits, sends or publishes.</gcds-text>
     <gcds-heading tag="h2">Limitations</gcds-heading>
-    <ul>
+    <ul class="prose-list">
       <li>Automated tools detect only some WCAG failures. A high score does not mean a product conforms to WCAG 2.2 AA.</li>
       <li>Scores depend on which pages are tested. Products with more complex signed-in flows may score lower simply because more of them is tested.</li>
       <li>Teams label GitHub issues differently and track work in different repositories, so issue counts are not directly comparable.</li>
@@ -602,21 +602,21 @@ function methodologyPage(lang) {
     </ul>`
       : html`
     <gcds-heading tag="h2">Ce que nous mesurons</gcds-heading>
-    <ul>
+    <ul class="prose-list">
       <li><strong>Note automatisée WCAG 2.2 AA.</strong> Chaque page est testée avec <a href="https://github.com/dequelabs/axe-core" lang="en">axe-core</a>, à l'aide des règles étiquetées <code>${tags}</code>. La note d'une page est le pourcentage de règles applicables qui réussissent : règles réussies ÷ (réussies + en échec). La note d'un produit est la moyenne des notes de ses pages. La note de la plateforme est la moyenne des trois produits. Les règles qu'axe ne peut trancher (« à vérifier ») ne sont pas comptées.</li>
       <li><strong>Accessibilité Lighthouse.</strong> Catégorie accessibilité de Google Lighthouse (0 à 100) pour les mêmes pages. Elle est pondérée différemment de la note axe et sert de deuxième avis.</li>
       <li><strong>Enjeux GitHub.</strong> Enjeux portant l'étiquette d'accessibilité de chaque produit. Le nombre d'enjeux ouverts à la fin d'un trimestre est calculé à partir des dates d'ouverture et de fermeture.</li>
     </ul>
     <gcds-heading tag="h2">Statut</gcds-heading>
-    <ul>
+    <ul class="prose-list">
       <li>${statusBadge("on-track", t)} : note automatisée de ${formatPct(th.onTrack, lang)} ou plus</li>
       <li>${statusBadge("needs-work", t)} : de ${formatPct(th.needsWork, lang)} à moins de ${formatPct(th.onTrack, lang)}</li>
       <li>${statusBadge("at-risk", t)} : moins de ${formatPct(th.needsWork, lang)}</li>
     </ul>
     <gcds-heading tag="h2">Pages testées</gcds-heading>
-    <p>Chaque produit a une liste de pages publiques, ainsi que des pages nécessitant une connexion pour Formulaires GC et Notification GC, dans <code>config/products.json</code>. Les pages du Système de design GC sont un échantillon aléatoire fixe des pages actuelles de son plan du site (les anciennes versions de la documentation sont exclues), réparti également entre l'anglais et le français. Les pages nécessitant une connexion sont analysées en production avec une session enregistrée par une personne qui se connecte elle-même (<code>npm run login</code>). L'outil ne fait que charger les pages : il ne clique pas, ne soumet rien, n'envoie rien et ne publie rien.</p>
+    <gcds-text>Chaque produit a une liste de pages publiques, ainsi que des pages nécessitant une connexion pour Formulaires GC et Notification GC, dans <code>config/products.json</code>. Les pages du Système de design GC sont un échantillon aléatoire fixe des pages actuelles de son plan du site (les anciennes versions de la documentation sont exclues), réparti également entre l'anglais et le français. Les pages nécessitant une connexion sont analysées en production avec une session enregistrée par une personne qui se connecte elle-même (<code>npm run login</code>). L'outil ne fait que charger les pages : il ne clique pas, ne soumet rien, n'envoie rien et ne publie rien.</gcds-text>
     <gcds-heading tag="h2">Limites</gcds-heading>
-    <ul>
+    <ul class="prose-list">
       <li>Les outils automatisés ne détectent qu'une partie des non-conformités aux WCAG. Une note élevée ne signifie pas qu'un produit est conforme aux WCAG 2.2 AA.</li>
       <li>Les notes dépendent des pages testées. Un produit dont les parcours connectés sont plus complexes peut obtenir une note plus basse simplement parce qu'une plus grande partie est testée.</li>
       <li>Les équipes étiquettent les enjeux GitHub différemment et utilisent des dépôts différents; les nombres d'enjeux ne sont donc pas directement comparables.</li>

@@ -260,8 +260,23 @@ tbody th {
   text-align: right;
 }
 code {
-  font-size: 0.8125rem;
+  font-size: 0.85em;
   color: var(--obs-muted);
+}
+
+/* Plain lists in body copy, matched to gcds-text sizing */
+.prose-list {
+  max-width: var(--gcds-text-character-limit, 65ch);
+  margin: 0 0 1.5rem;
+  padding-left: 1.5rem;
+  font: var(--gcds-text-size-body-desktop);
+  color: var(--gcds-text-primary, #333);
+}
+.prose-list li + li {
+  margin-top: 0.75rem;
+}
+@media only screen and (width < 48em) {
+  .prose-list { font: var(--gcds-text-size-body-mobile); }
 }
 
 .issue-list li {
