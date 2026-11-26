@@ -1,0 +1,1318 @@
+{
+  "scannedAt": "2026-11-26T19:58:50.791Z",
+  "tools": {
+    "axe": "4.14.1",
+    "lighthouse": "13.6.0"
+  },
+  "config": {
+    "axeTags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa"
+    ],
+    "lighthouse": true,
+    "publicOnly": true
+  },
+  "products": {
+    "design-system": {
+      "pages": [
+        {
+          "name": "Home",
+          "url": "https://design-system.canada.ca/en/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/",
+          "httpStatus": 200,
+          "title": "Home | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accueil",
+          "url": "https://systeme-design.canada.ca/fr/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/",
+          "httpStatus": 200,
+          "title": "Accueil | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Breadcrumbs - Design",
+          "url": "https://design-system.canada.ca/en/components/breadcrumbs/design/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/breadcrumbs/design/",
+          "httpStatus": 200,
+          "title": "Breadcrumbs - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Card - Use case",
+          "url": "https://design-system.canada.ca/en/components/card/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/card/",
+          "httpStatus": 200,
+          "title": "Card - Use case | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 2,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Card - Design",
+          "url": "https://design-system.canada.ca/en/components/card/design/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/card/design/",
+          "httpStatus": 200,
+          "title": "Card - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 38,
+            "incomplete": 2,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Error message - Design",
+          "url": "https://design-system.canada.ca/en/components/error-message/design/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/error-message/design/",
+          "httpStatus": 200,
+          "title": "Error message - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Footer - Code",
+          "url": "https://design-system.canada.ca/en/components/footer/code/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/footer/code/",
+          "httpStatus": 200,
+          "title": "Footer - Code | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 40,
+            "incomplete": 2,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Grid - Design",
+          "url": "https://design-system.canada.ca/en/components/grid/design/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/grid/design/",
+          "httpStatus": 200,
+          "title": "Grid - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Language toggle - Code",
+          "url": "https://design-system.canada.ca/en/components/language-toggle/code/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/language-toggle/code/",
+          "httpStatus": 200,
+          "title": "Language toggle - Code | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 39,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Language toggle - Design",
+          "url": "https://design-system.canada.ca/en/components/language-toggle/design/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/language-toggle/design/",
+          "httpStatus": 200,
+          "title": "Language toggle - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Link - Code",
+          "url": "https://design-system.canada.ca/en/components/link/code/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/link/code/",
+          "httpStatus": 200,
+          "title": "Link - Code | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 39,
+            "incomplete": 2,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Textarea - Design",
+          "url": "https://design-system.canada.ca/en/components/textarea/design/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/textarea/design/",
+          "httpStatus": 200,
+          "title": "Textarea - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Align items",
+          "url": "https://design-system.canada.ca/en/css-shortcuts/align-items/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/css-shortcuts/align-items/",
+          "httpStatus": 200,
+          "title": "Align items | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Border radius",
+          "url": "https://design-system.canada.ca/en/css-shortcuts/border-radius/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/css-shortcuts/border-radius/",
+          "httpStatus": 200,
+          "title": "Border radius | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Grid columns",
+          "url": "https://design-system.canada.ca/en/css-shortcuts/grid-columns/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/css-shortcuts/grid-columns/",
+          "httpStatus": 200,
+          "title": "Grid columns | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Icon size",
+          "url": "https://design-system.canada.ca/en/css-shortcuts/icon-size/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/css-shortcuts/icon-size/",
+          "httpStatus": 200,
+          "title": "Icon size | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Reset styles",
+          "url": "https://design-system.canada.ca/en/css-shortcuts/reset-styles/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/css-shortcuts/reset-styles/",
+          "httpStatus": 200,
+          "title": "Reset styles | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 36,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Basic page template",
+          "url": "https://design-system.canada.ca/en/page-templates/basic/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/page-templates/basic/",
+          "httpStatus": 200,
+          "title": "Basic page template | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Install Vue",
+          "url": "https://design-system.canada.ca/en/start-to-use/develop/vue/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/start-to-use/develop/vue/",
+          "httpStatus": 200,
+          "title": "Install Vue | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "À propos de Système de design GC",
+          "url": "https://systeme-design.canada.ca/fr/a-propos/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/a-propos/",
+          "httpStatus": 200,
+          "title": "À propos de Système de design GC | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Barre de navigation supérieure - Cas d'utilisation",
+          "url": "https://systeme-design.canada.ca/fr/composants/barre-de-navigation-superieure/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/barre-de-navigation-superieure/",
+          "httpStatus": 200,
+          "title": "Barre de navigation supérieure - Cas d'utilisation | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Bascule de langue - Design",
+          "url": "https://systeme-design.canada.ca/fr/composants/bascule-de-langue/design/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/bascule-de-langue/design/",
+          "httpStatus": 200,
+          "title": "Bascule de langue - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Boutons radio - Cas d'utilisation",
+          "url": "https://systeme-design.canada.ca/fr/composants/boutons-radio/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/boutons-radio/",
+          "httpStatus": 200,
+          "title": "Boutons radio - Cas d'utilisation | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Boutons radio - Design",
+          "url": "https://systeme-design.canada.ca/fr/composants/boutons-radio/design/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/boutons-radio/design/",
+          "httpStatus": 200,
+          "title": "Boutons radio - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Carte - Design",
+          "url": "https://systeme-design.canada.ca/fr/composants/carte/design/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/carte/design/",
+          "httpStatus": 200,
+          "title": "Carte - Design | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 38,
+            "incomplete": 2,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "En-tête - Code",
+          "url": "https://systeme-design.canada.ca/fr/composants/en-tete/code/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/en-tete/code/",
+          "httpStatus": 200,
+          "title": "En-tête - Code | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 40,
+            "incomplete": 2,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Indicateur d'étape - Cas d'utilisation",
+          "url": "https://systeme-design.canada.ca/fr/composants/indicateur-detape/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/indicateur-detape/",
+          "httpStatus": 200,
+          "title": "Indicateur d'étape - Cas d'utilisation | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Téléverseur de fichiers - Code",
+          "url": "https://systeme-design.canada.ca/fr/composants/televerseur-de-fichiers/code/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/televerseur-de-fichiers/code/",
+          "httpStatus": 200,
+          "title": "Téléverseur de fichiers - Code | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 39,
+            "incomplete": 2,
+            "violationCount": 1,
+            "score": 97.5,
+            "violations": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+                "wcag": [
+                  "1.4.3"
+                ],
+                "nodes": 1,
+                "targets": [
+                  ".preview-container[data-astro-cid-tkbc2ajd=\"\"]:nth-child(49) > iframe[title=\"Component preview\"] gcds-file-uploader,button"
+                ]
+              }
+            ]
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Valider les composants de formulaire",
+          "url": "https://systeme-design.canada.ca/fr/composants/valider-les-composants-de-formulaire/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/valider-les-composants-de-formulaire/",
+          "httpStatus": 200,
+          "title": "Valider les composants de formulaire | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Installation dans un projet Angular",
+          "url": "https://systeme-design.canada.ca/fr/demarrer/developpement/angular/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/demarrer/developpement/angular/",
+          "httpStatus": 200,
+          "title": "Installation dans un projet Angular | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Modèles de page",
+          "url": "https://systeme-design.canada.ca/fr/modeles-de-page/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/modeles-de-page/",
+          "httpStatus": 200,
+          "title": "Modèles de page | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Couleur de l'arrière-plan",
+          "url": "https://systeme-design.canada.ca/fr/raccourcis-css/couleur-de-larriere-plan/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/raccourcis-css/couleur-de-larriere-plan/",
+          "httpStatus": 200,
+          "title": "Couleur de l'arrière-plan | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Dégagement",
+          "url": "https://systeme-design.canada.ca/fr/raccourcis-css/degagement/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/raccourcis-css/degagement/",
+          "httpStatus": 200,
+          "title": "Dégagement | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 36,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Habillage de l’élément flexible",
+          "url": "https://systeme-design.canada.ca/fr/raccourcis-css/habillage-de-lelement-flexible/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/raccourcis-css/habillage-de-lelement-flexible/",
+          "httpStatus": 200,
+          "title": "Habillage de l’élément flexible | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Ordre",
+          "url": "https://systeme-design.canada.ca/fr/raccourcis-css/ordre/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/raccourcis-css/ordre/",
+          "httpStatus": 200,
+          "title": "Ordre | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Transformation de texte",
+          "url": "https://systeme-design.canada.ca/fr/raccourcis-css/transformation-de-texte/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/raccourcis-css/transformation-de-texte/",
+          "httpStatus": 200,
+          "title": "Transformation de texte | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 34,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        }
+      ]
+    },
+    "forms": {
+      "pages": [
+        {
+          "name": "Language selection",
+          "url": "https://forms-formulaires.alpha.canada.ca/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/",
+          "httpStatus": 200,
+          "title": "",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 21,
+            "incomplete": 0,
+            "violationCount": 1,
+            "score": 95.5,
+            "violations": [
+              {
+                "id": "document-title",
+                "impact": "serious",
+                "help": "Documents must have <title> element to aid in navigation",
+                "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+                "wcag": [
+                  "2.4.2"
+                ],
+                "nodes": 1,
+                "targets": [
+                  "html"
+                ]
+              }
+            ]
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 96,
+            "failing": [
+              {
+                "id": "document-title",
+                "title": "Document doesn't have a `<title>` element"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sign in",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/auth/login",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/auth/login",
+          "httpStatus": 200,
+          "title": "Sign in",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 27,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Connexion",
+          "url": "https://forms-formulaires.alpha.canada.ca/fr/auth/login",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/fr/auth/login",
+          "httpStatus": 200,
+          "title": "Se connecter",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 27,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Create account",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/auth/register",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/auth/register",
+          "httpStatus": 200,
+          "title": "Create an account",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 30,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Support",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/support",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/support",
+          "httpStatus": 200,
+          "title": "Get support",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 98,
+            "failing": [
+              {
+                "id": "heading-order",
+                "title": "Heading elements are not in a sequentially-descending order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Soutien",
+          "url": "https://forms-formulaires.alpha.canada.ca/fr/support",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/fr/support",
+          "httpStatus": 200,
+          "title": "Obtenir du soutien",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 98,
+            "failing": [
+              {
+                "id": "heading-order",
+                "title": "Heading elements are not in a sequentially-descending order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Contact",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/contact",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/contact",
+          "httpStatus": 200,
+          "title": "Contact us",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 98,
+            "failing": [
+              {
+                "id": "heading-order",
+                "title": "Heading elements are not in a sequentially-descending order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Terms of use",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/terms-of-use",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/terms-of-use",
+          "httpStatus": 200,
+          "title": "GC Forms terms of use",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 25,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        }
+      ]
+    },
+    "notify": {
+      "pages": [
+        {
+          "name": "Home",
+          "url": "https://notification.canada.ca/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/",
+          "httpStatus": 200,
+          "title": "Home – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accueil",
+          "url": "https://notification.canada.ca/accueil",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/accueil",
+          "httpStatus": 200,
+          "title": "Accueil – Notification",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Features",
+          "url": "https://notification.canada.ca/features",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/features",
+          "httpStatus": 200,
+          "title": "Features – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 30,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Fonctionnalités",
+          "url": "https://notification.canada.ca/fonctionnalites",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/fonctionnalites",
+          "httpStatus": 200,
+          "title": "Fonctionnalités – Notification",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 30,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Guidance",
+          "url": "https://notification.canada.ca/guidance",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/guidance",
+          "httpStatus": 200,
+          "title": "Guidance – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accessibility",
+          "url": "https://notification.canada.ca/accessibility",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/accessibility",
+          "httpStatus": 200,
+          "title": "Accessibility – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 29,
+            "incomplete": 0,
+            "violationCount": 1,
+            "score": 96.7,
+            "violations": [
+              {
+                "id": "target-size",
+                "impact": "serious",
+                "help": "All touch targets must be 24px large, or leave sufficient space",
+                "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+                "wcag": [
+                  "2.5.8"
+                ],
+                "nodes": 1,
+                "targets": [
+                  "a[href$=\"accessibility-202512\"]"
+                ]
+              }
+            ]
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 97,
+            "failing": [
+              {
+                "id": "target-size",
+                "title": "Touch targets do not have sufficient size or spacing."
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sign in",
+          "url": "https://notification.canada.ca/sign-in",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/sign-in",
+          "httpStatus": 200,
+          "title": "Sign in – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Create an account",
+          "url": "https://notification.canada.ca/register",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/register",
+          "httpStatus": 200,
+          "title": "Créer un compte – Notification",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Contact",
+          "url": "https://notification.canada.ca/contact",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/en/contact",
+          "httpStatus": 200,
+          "title": "Contact us – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        }
+      ]
+    }
+  }
+}
