@@ -194,6 +194,7 @@ function layout({ lang, pageId, title, body }) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(docTitle)}</title>
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="${GCDS_CDN}/gcds.css">
   <script type="module" src="${GCDS_CDN}/gcds.esm.js"></script>
   <link rel="stylesheet" href="../styles.css">
@@ -637,6 +638,7 @@ function languageSelectPage() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(STRINGS.en.siteTitle)} / ${esc(STRINGS.fr.siteTitle)}</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="${GCDS_CDN}/gcds.css">
   <script type="module" src="${GCDS_CDN}/gcds.esm.js"></script>
   <link rel="stylesheet" href="styles.css">
@@ -664,6 +666,7 @@ function write(rel, content) {
 
 fs.rmSync(DIST_DIR, { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, "src/styles.css"), path.join(DIST_DIR, "styles.css"));
+fs.cpSync(path.join(ROOT, "src/favicon.ico"), path.join(DIST_DIR, "favicon.ico"));
 write("index.html", languageSelectPage());
 for (const lang of LANGS) {
   write(`${lang}/index.html`, overviewPage(lang));
