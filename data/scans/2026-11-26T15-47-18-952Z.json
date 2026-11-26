@@ -1,0 +1,894 @@
+{
+  "scannedAt": "2026-11-26T15:47:18.952Z",
+  "tools": {
+    "axe": "4.14.1",
+    "lighthouse": "13.6.0"
+  },
+  "config": {
+    "axeTags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21a",
+      "wcag21aa",
+      "wcag22aa"
+    ],
+    "lighthouse": true,
+    "publicOnly": false
+  },
+  "products": {
+    "design-system": {
+      "pages": [
+        {
+          "name": "Home",
+          "url": "https://design-system.canada.ca/en/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/",
+          "httpStatus": 200,
+          "title": "Home | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accueil",
+          "url": "https://systeme-design.canada.ca/fr/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/",
+          "httpStatus": 200,
+          "title": "Accueil | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Components overview",
+          "url": "https://design-system.canada.ca/en/components/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/",
+          "httpStatus": 200,
+          "title": "Components | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 33,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Button",
+          "url": "https://design-system.canada.ca/en/components/button/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/button/",
+          "httpStatus": 200,
+          "title": "Button - Use case | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Input",
+          "url": "https://design-system.canada.ca/en/components/input/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/input/",
+          "httpStatus": 200,
+          "title": "Input - Use case | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Error summary",
+          "url": "https://design-system.canada.ca/en/components/error-summary/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/error-summary/",
+          "httpStatus": 200,
+          "title": "Error summary - Use case | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Date input",
+          "url": "https://design-system.canada.ca/en/components/date-input/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/date-input/",
+          "httpStatus": 200,
+          "title": "Date input - Use case | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Header",
+          "url": "https://design-system.canada.ca/en/components/header/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/components/header/",
+          "httpStatus": 200,
+          "title": "Header - Use case | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Bouton",
+          "url": "https://systeme-design.canada.ca/fr/composants/bouton/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/bouton/",
+          "httpStatus": 200,
+          "title": "Bouton - Cas d'utilisation | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Champ de saisie",
+          "url": "https://systeme-design.canada.ca/fr/composants/champ-de-saisie/",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://systeme-design.canada.ca/fr/composants/champ-de-saisie/",
+          "httpStatus": 200,
+          "title": "Champ de saisie - Cas d'utilisation | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 37,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accessibility",
+          "url": "https://design-system.canada.ca/en/accessibility/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://design-system.canada.ca/en/accessibility/",
+          "httpStatus": 200,
+          "title": "Accessibility in GC Design System | GC Design System",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        }
+      ]
+    },
+    "forms": {
+      "pages": [
+        {
+          "name": "Language selection",
+          "url": "https://forms-formulaires.alpha.canada.ca/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/",
+          "httpStatus": 200,
+          "title": "",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 21,
+            "incomplete": 0,
+            "violationCount": 1,
+            "score": 95.5,
+            "violations": [
+              {
+                "id": "document-title",
+                "impact": "serious",
+                "help": "Documents must have <title> element to aid in navigation",
+                "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright",
+                "wcag": [
+                  "2.4.2"
+                ],
+                "nodes": 1,
+                "targets": [
+                  "html"
+                ]
+              }
+            ]
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 96,
+            "failing": [
+              {
+                "id": "document-title",
+                "title": "Document doesn't have a `<title>` element"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sign in",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/auth/login",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/auth/login",
+          "httpStatus": 200,
+          "title": "Sign in",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 27,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Connexion",
+          "url": "https://forms-formulaires.alpha.canada.ca/fr/auth/login",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/fr/auth/login",
+          "httpStatus": 200,
+          "title": "Se connecter",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 27,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Create account",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/auth/register",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/auth/register",
+          "httpStatus": 200,
+          "title": "Create an account",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 30,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Support",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/support",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/support",
+          "httpStatus": 200,
+          "title": "Get support",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 98,
+            "failing": [
+              {
+                "id": "heading-order",
+                "title": "Heading elements are not in a sequentially-descending order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Soutien",
+          "url": "https://forms-formulaires.alpha.canada.ca/fr/support",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/fr/support",
+          "httpStatus": 200,
+          "title": "Obtenir du soutien",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 98,
+            "failing": [
+              {
+                "id": "heading-order",
+                "title": "Heading elements are not in a sequentially-descending order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Contact",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/contact",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/contact",
+          "httpStatus": 200,
+          "title": "Contact us",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 98,
+            "failing": [
+              {
+                "id": "heading-order",
+                "title": "Heading elements are not in a sequentially-descending order"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Terms of use",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/terms-of-use",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/terms-of-use",
+          "httpStatus": 200,
+          "title": "GC Forms terms of use",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 25,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "My forms",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/forms",
+          "lang": "en",
+          "auth": true,
+          "status": "auth-required",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/auth/login",
+          "httpStatus": 200
+        },
+        {
+          "name": "Mes formulaires",
+          "url": "https://forms-formulaires.alpha.canada.ca/fr/forms",
+          "lang": "fr",
+          "auth": true,
+          "status": "auth-required",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/fr/auth/login",
+          "httpStatus": 200
+        },
+        {
+          "name": "Form builder: edit",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/edit",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Form builder: translate",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/edit/translate",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Form builder: logic",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/edit/logic",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Form builder: preview",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/preview",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Form builder: settings",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/settings",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Form builder: publish",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/publish",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Responses",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/responses",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: formsFormId. Run `npm run login`."
+        },
+        {
+          "name": "Profile",
+          "url": "https://forms-formulaires.alpha.canada.ca/en/profile",
+          "lang": "en",
+          "auth": true,
+          "status": "auth-required",
+          "finalUrl": "https://forms-formulaires.alpha.canada.ca/en/auth/login",
+          "httpStatus": 200
+        }
+      ]
+    },
+    "notify": {
+      "pages": [
+        {
+          "name": "Home",
+          "url": "https://notification.canada.ca/",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/",
+          "httpStatus": 200,
+          "title": "Home – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accueil",
+          "url": "https://notification.canada.ca/accueil",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/accueil",
+          "httpStatus": 200,
+          "title": "Accueil – Notification",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Features",
+          "url": "https://notification.canada.ca/features",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/features",
+          "httpStatus": 200,
+          "title": "Features – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 30,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Fonctionnalités",
+          "url": "https://notification.canada.ca/fonctionnalites",
+          "lang": "fr",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/fonctionnalites",
+          "httpStatus": 200,
+          "title": "Fonctionnalités – Notification",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 30,
+            "incomplete": 1,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Guidance",
+          "url": "https://notification.canada.ca/guidance",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/guidance",
+          "httpStatus": 200,
+          "title": "Guidance – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 28,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Accessibility",
+          "url": "https://notification.canada.ca/accessibility",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/accessibility",
+          "httpStatus": 200,
+          "title": "Accessibility – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 29,
+            "incomplete": 0,
+            "violationCount": 1,
+            "score": 96.7,
+            "violations": [
+              {
+                "id": "target-size",
+                "impact": "serious",
+                "help": "All touch targets must be 24px large, or leave sufficient space",
+                "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright",
+                "wcag": [
+                  "2.5.8"
+                ],
+                "nodes": 1,
+                "targets": [
+                  "a[href$=\"accessibility-202512\"]"
+                ]
+              }
+            ]
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 97,
+            "failing": [
+              {
+                "id": "target-size",
+                "title": "Touch targets do not have sufficient size or spacing."
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sign in",
+          "url": "https://notification.canada.ca/sign-in",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/sign-in",
+          "httpStatus": 200,
+          "title": "Sign in – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Create an account",
+          "url": "https://notification.canada.ca/register",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/register",
+          "httpStatus": 200,
+          "title": "Create an account – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 31,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Contact",
+          "url": "https://notification.canada.ca/contact",
+          "lang": "en",
+          "auth": false,
+          "status": "ok",
+          "finalUrl": "https://notification.canada.ca/en/contact",
+          "httpStatus": 200,
+          "title": "Contact us – Notify",
+          "axe": {
+            "engineVersion": "4.14.1",
+            "passes": 32,
+            "incomplete": 0,
+            "violationCount": 0,
+            "score": 100,
+            "violations": []
+          },
+          "lighthouse": {
+            "version": "13.6.0",
+            "score": 100,
+            "failing": []
+          }
+        },
+        {
+          "name": "Your services",
+          "url": "https://notification.canada.ca/accounts",
+          "lang": "en",
+          "auth": true,
+          "status": "auth-required",
+          "finalUrl": "https://notification.canada.ca/sign-in?next=/accounts",
+          "httpStatus": 200
+        },
+        {
+          "name": "Service dashboard",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId. Run `npm run login`."
+        },
+        {
+          "name": "Templates",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/templates",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId. Run `npm run login`."
+        },
+        {
+          "name": "View template",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/templates/{notifyTemplateId}",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId, notifyTemplateId. Run `npm run login`."
+        },
+        {
+          "name": "Edit template",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/templates/{notifyTemplateId}/edit",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId, notifyTemplateId. Run `npm run login`."
+        },
+        {
+          "name": "Send: one-off recipient",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/send/{notifyTemplateId}/one-off",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId, notifyTemplateId. Run `npm run login`."
+        },
+        {
+          "name": "Team members",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/users",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId. Run `npm run login`."
+        },
+        {
+          "name": "Service settings",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/service-settings",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId. Run `npm run login`."
+        },
+        {
+          "name": "API integration",
+          "url": "https://notification.canada.ca/services/{notifyServiceId}/api",
+          "lang": "en",
+          "auth": true,
+          "status": "skipped",
+          "reason": "Not configured: notifyServiceId. Run `npm run login`."
+        },
+        {
+          "name": "Your profile",
+          "url": "https://notification.canada.ca/user-profile",
+          "lang": "en",
+          "auth": true,
+          "status": "auth-required",
+          "finalUrl": "https://notification.canada.ca/sign-in?next=/user-profile",
+          "httpStatus": 200
+        }
+      ]
+    }
+  }
+}

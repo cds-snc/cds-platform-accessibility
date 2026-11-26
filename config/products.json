@@ -1,0 +1,104 @@
+{
+  "thresholds": {
+    "onTrack": 95,
+    "needsWork": 85
+  },
+  "axeTags": ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"],
+  "products": [
+    {
+      "id": "design-system",
+      "name": { "en": "GC Design System", "fr": "Système de design GC" },
+      "description": {
+        "en": "Components, patterns and guidance for accessible and consistent services.",
+        "fr": "Composants, modèles et conseils pour des services accessibles et cohérents."
+      },
+      "url": { "en": "https://design-system.canada.ca/en/", "fr": "https://systeme-design.canada.ca/fr/" },
+      "loginPathPattern": null,
+      "github": [
+        { "repo": "cds-snc/gcds-components", "label": "accessibility" },
+        { "repo": "cds-snc/gcds-docs", "label": "Accessiblity | Accessibilité" },
+        { "repo": "cds-snc/gcds-tokens", "label": "Accessiblity | Accessibilité" },
+        { "repo": "cds-snc/gcds-examples", "label": "Accessiblity | Accessibilité" },
+        { "repo": "cds-snc/gcds-css-shortcuts", "label": "Accessiblity | Accessibilité" },
+        { "repo": "cds-snc/gcds-fonts", "label": "Accessiblity | Accessibilité" }
+      ],
+      "sitemap": {
+        "url": "https://design-system.canada.ca/sitemap-index.xml",
+        "exclude": ["/\\d+\\.\\d+\\.\\d+/"],
+        "hostByLang": { "en": "design-system.canada.ca", "fr": "systeme-design.canada.ca" },
+        "titleSuffix": " | GC Design System",
+        "sample": { "size": 34, "seed": "gcds-2026" }
+      },
+      "pages": [
+        { "name": "Home", "url": "https://design-system.canada.ca/en/", "lang": "en" },
+        { "name": "Accueil", "url": "https://systeme-design.canada.ca/fr/", "lang": "fr" }
+      ]
+    },
+    {
+      "id": "forms",
+      "name": { "en": "GC Forms", "fr": "Formulaires GC" },
+      "description": {
+        "en": "Build and publish accessible forms and digital services.",
+        "fr": "Créer et publier des formulaires et des services numériques accessibles."
+      },
+      "url": { "en": "https://articles.alpha.canada.ca/forms-formulaires/", "fr": "https://articles.alpha.canada.ca/forms-formulaires/fr/" },
+      "loginPathPattern": "/auth/login",
+      "github": [{ "repo": "cds-snc/platform-forms-client", "label": "a11y" }],
+      "pages": [
+        { "name": "Language selection", "url": "https://forms-formulaires.alpha.canada.ca/", "lang": "en" },
+        { "name": "Sign in", "url": "https://forms-formulaires.alpha.canada.ca/en/auth/login", "lang": "en" },
+        { "name": "Connexion", "url": "https://forms-formulaires.alpha.canada.ca/fr/auth/login", "lang": "fr" },
+        { "name": "Create account", "url": "https://forms-formulaires.alpha.canada.ca/en/auth/register", "lang": "en" },
+        { "name": "Support", "url": "https://forms-formulaires.alpha.canada.ca/en/support", "lang": "en" },
+        { "name": "Soutien", "url": "https://forms-formulaires.alpha.canada.ca/fr/support", "lang": "fr" },
+        { "name": "Contact", "url": "https://forms-formulaires.alpha.canada.ca/en/contact", "lang": "en" },
+        { "name": "Terms of use", "url": "https://forms-formulaires.alpha.canada.ca/en/terms-of-use", "lang": "en" },
+        { "name": "My forms", "url": "https://forms-formulaires.alpha.canada.ca/en/forms", "lang": "en", "auth": true },
+        { "name": "Mes formulaires", "url": "https://forms-formulaires.alpha.canada.ca/fr/forms", "lang": "fr", "auth": true },
+        { "name": "Form builder: edit", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/edit", "lang": "en", "auth": true },
+        { "name": "Form builder: translate", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/edit/translate", "lang": "en", "auth": true },
+        { "name": "Form builder: logic", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/edit/logic", "lang": "en", "auth": true },
+        { "name": "Form builder: preview", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/preview", "lang": "en", "auth": true },
+        { "name": "Form builder: settings", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/settings", "lang": "en", "auth": true, "requiresSavedForm": true },
+        { "name": "Form builder: publish", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/publish", "lang": "en", "auth": true, "requiresSavedForm": true },
+        { "name": "Responses", "url": "https://forms-formulaires.alpha.canada.ca/en/form-builder/{formsFormId}/responses", "lang": "en", "auth": true, "requiresSavedForm": true },
+        { "name": "Profile", "url": "https://forms-formulaires.alpha.canada.ca/en/profile", "lang": "en", "auth": true }
+      ]
+    },
+    {
+      "id": "notify",
+      "name": { "en": "GC Notify", "fr": "Notification GC" },
+      "description": {
+        "en": "Send accessible email and text messages to people.",
+        "fr": "Envoyer des courriels et des messages texte accessibles."
+      },
+      "url": { "en": "https://notification.canada.ca/", "fr": "https://notification.canada.ca/accueil" },
+      "loginPathPattern": "/sign-in",
+      "github": [
+        { "repo": "cds-snc/notification-planning", "label": "Accessiblity | Accessibilité" },
+        { "repo": "cds-snc/notification-admin", "label": "a11y" }
+      ],
+      "pages": [
+        { "name": "Home", "url": "https://notification.canada.ca/", "lang": "en" },
+        { "name": "Accueil", "url": "https://notification.canada.ca/accueil", "lang": "fr" },
+        { "name": "Features", "url": "https://notification.canada.ca/features", "lang": "en" },
+        { "name": "Fonctionnalités", "url": "https://notification.canada.ca/fonctionnalites", "lang": "fr" },
+        { "name": "Guidance", "url": "https://notification.canada.ca/guidance", "lang": "en" },
+        { "name": "Accessibility", "url": "https://notification.canada.ca/accessibility", "lang": "en" },
+        { "name": "Sign in", "url": "https://notification.canada.ca/sign-in", "lang": "en" },
+        { "name": "Create an account", "url": "https://notification.canada.ca/register", "lang": "en" },
+        { "name": "Contact", "url": "https://notification.canada.ca/contact", "lang": "en" },
+        { "name": "Your services", "url": "https://notification.canada.ca/accounts", "lang": "en", "auth": true },
+        { "name": "Service dashboard", "url": "https://notification.canada.ca/services/{notifyServiceId}", "lang": "en", "auth": true },
+        { "name": "Templates", "url": "https://notification.canada.ca/services/{notifyServiceId}/templates", "lang": "en", "auth": true },
+        { "name": "View template", "url": "https://notification.canada.ca/services/{notifyServiceId}/templates/{notifyTemplateId}", "lang": "en", "auth": true },
+        { "name": "Edit template", "url": "https://notification.canada.ca/services/{notifyServiceId}/templates/{notifyTemplateId}/edit", "lang": "en", "auth": true },
+        { "name": "Send: one-off recipient", "url": "https://notification.canada.ca/services/{notifyServiceId}/send/{notifyTemplateId}/one-off", "lang": "en", "auth": true },
+        { "name": "Team members", "url": "https://notification.canada.ca/services/{notifyServiceId}/users", "lang": "en", "auth": true },
+        { "name": "Service settings", "url": "https://notification.canada.ca/services/{notifyServiceId}/service-settings", "lang": "en", "auth": true },
+        { "name": "API integration", "url": "https://notification.canada.ca/services/{notifyServiceId}/api", "lang": "en", "auth": true },
+        { "name": "Your profile", "url": "https://notification.canada.ca/user-profile", "lang": "en", "auth": true }
+      ]
+    }
+  ]
+}

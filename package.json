@@ -1,0 +1,26 @@
+{
+  "name": "cds-platform-accessibility",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Compare accessibility across CDS platform products (GC Forms, GC Notify, GC Design System).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "npx playwright install chromium",
+    "login": "node scripts/login.mjs",
+    "scan": "node scripts/scan.mjs",
+    "github": "node scripts/github.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "refresh": "npm run scan && npm run github && npm run build",
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "test:a11y": "npm run build && node scripts/check-dashboard.mjs"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "lighthouse": "^13.6.0",
+    "playwright": "^1.65.1"
+  }
+}

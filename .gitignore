@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Saved login sessions and target IDs. Never commit these.
+.auth/
