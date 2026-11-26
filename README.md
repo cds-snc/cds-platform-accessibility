@@ -5,7 +5,7 @@ Live dashboard: https://cds-snc.github.io/cds-platform-accessibility/
 A bilingual (EN/FR) static dashboard comparing accessibility across CDS platform products:
 **GC Design System**, **GC Forms** and **GC Notify**. See [docs/mockup.png](docs/mockup.png) for the original concept.
 
-It combines three data sources:
+It combines three data sources, plus a self-reported **Delivery practices** page (`config/delivery-practices.json`):
 
 | Source | What it gives | How it's collected |
 | --- | --- | --- |
@@ -61,6 +61,15 @@ When the session expires, those pages show as "Not scanned: sign-in required". R
 - Per product: name/description (EN/FR), the GitHub `repo` + `label` pairs, and the `pages` to scan. Set `"auth": true` on signed-in pages. Use `{notifyServiceId}`, `{notifyTemplateId}` and `{formsFormId}` placeholders in their URLs.
 - Optional per-product `sitemap`: pages are discovered from the sitemap at scan time and added to `pages`. Options: `url` (sitemap or sitemap index), `exclude` (regexes on the path; GC Design System excludes archived versioned docs such as `/components/1.6.0/`), `hostByLang` (EN/FR domains), `titleSuffix` (stripped from page titles, which become page names) and `sample` (`size` + `seed`). With `sample`, a seeded random sample split evenly between EN and FR is scanned, so the same pages are scanned each run and trends stay comparable. Change the seed to rotate the sample.
 
+`config/delivery-practices.json` holds the **Delivery practices** page: a list of practices (or groups with nested `practices`), each with an EN/FR `name`, an optional `description` and a `status` per product id. A status is one of:
+
+- `"yes"`: practiced and evidenced
+- `"no"`: not practiced or not applicable
+- `"unknown"`: not yet assessed (the default for any product left out)
+- `"YYYY-MM"` or `"YYYY-MM-DD"`: date of the most recent occurrence, shown as month and year (used for Fable testing and third-party audits)
+
+Teams report these statuses themselves. The build fails if a status or product id isn't valid.
+
 ## Data
 
 - `data/scans/*.json`: one file per scan run. Keep these files: the trend chart is built from them.
@@ -78,6 +87,7 @@ Every push to `main` runs [`.github/workflows/pages.yml`](.github/workflows/page
 
 ```
 config/products.json      products, pages, GitHub labels, thresholds
+config/delivery-practices.json  delivery practices matrix (self-reported per product)
 scripts/scan.mjs          axe + Lighthouse scanner
 scripts/login.mjs         interactive login to save a session
 scripts/github.mjs        GitHub issue collector

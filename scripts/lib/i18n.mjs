@@ -4,7 +4,7 @@ export const STRINGS = {
   en: {
     siteTitle: "CDS Platform Accessibility",
     siteIntro: "A transparent view of accessibility across CDS platform products, based on automated WCAG 2.2 AA testing and tracked issues.",
-    nav: { label: "Main menu", overview: "Overview", issues: "Issues", methodology: "Methodology" },
+    nav: { label: "Main menu", overview: "Overview", issues: "Issues", delivery: "Delivery practices", methodology: "Methodology" },
     status: { "on-track": "On track", "needs-work": "Needs work", "at-risk": "At risk", "no-data": "No data" },
     statusCol: "Status",
     automatedScore: "Automated WCAG 2.2 AA score",
@@ -89,11 +89,29 @@ export const STRINGS = {
     noGithub: "No GitHub data yet. Run npm run github.",
     methodologyTitle: "Methodology",
     languageSelect: "Choose a language",
+    delivery: {
+      title: "Delivery practices",
+      intro: "How accessibility is embedded across the product delivery lifecycle for each CDS product.",
+      panelTitle: "Accessibility in delivery",
+      panelText: "A comparison of key accessibility practices across the product delivery process, from planning to testing and iteration.",
+      legend: "Legend",
+      status: {
+        yes: "Practiced and evidenced",
+        no: "Not practiced or not applicable",
+        unknown: "Not yet assessed",
+      },
+      dateLegend: "August 2026",
+      dateLegendText: "Month of the most recent session or audit",
+      practiceCol: "Delivery process and practices",
+      caption: "Accessibility practices by product",
+      mostRecent: "Most recent:",
+      note: "Teams report their own practices. Dates show the most recent Fable testing session or third-party audit.",
+    },
   },
   fr: {
     siteTitle: "Accessibilité de la plateforme du SNC",
     siteIntro: "Un portrait transparent de l'accessibilité des produits de plateforme du SNC, fondé sur des tests automatisés WCAG 2.2 AA et les enjeux suivis.",
-    nav: { label: "Menu principal", overview: "Aperçu", issues: "Enjeux", methodology: "Méthodologie" },
+    nav: { label: "Menu principal", overview: "Aperçu", issues: "Enjeux", delivery: "Pratiques de livraison", methodology: "Méthodologie" },
     status: { "on-track": "En bonne voie", "needs-work": "À améliorer", "at-risk": "À risque", "no-data": "Aucune donnée" },
     statusCol: "Statut",
     automatedScore: "Note automatisée WCAG 2.2 AA",
@@ -178,6 +196,24 @@ export const STRINGS = {
     noGithub: "Aucune donnée GitHub pour l'instant. Exécutez npm run github.",
     methodologyTitle: "Méthodologie",
     languageSelect: "Choisir une langue",
+    delivery: {
+      title: "Pratiques de livraison",
+      intro: "Comment l'accessibilité est intégrée à chaque étape du cycle de livraison de chaque produit du SNC.",
+      panelTitle: "L'accessibilité dans la livraison",
+      panelText: "Une comparaison des principales pratiques d'accessibilité tout au long du processus de livraison des produits, de la planification aux tests et à l'itération.",
+      legend: "Légende",
+      status: {
+        yes: "Pratique en place et démontrée",
+        no: "Pratique absente ou sans objet",
+        unknown: "Pas encore évaluée",
+      },
+      dateLegend: "août 2026",
+      dateLegendText: "Mois de la séance ou de l'audit le plus récent",
+      practiceCol: "Processus de livraison et pratiques",
+      caption: "Pratiques d'accessibilité par produit",
+      mostRecent: "Plus récent :",
+      note: "Les équipes déclarent elles-mêmes leurs pratiques. Les dates indiquent la séance de tests Fable ou l'audit par un tiers le plus récent.",
+    },
   },
 };
 
@@ -203,6 +239,14 @@ export function formatDate(iso, lang, withTime = false) {
     ? { dateStyle: "long", timeStyle: "short", timeZone: "America/Toronto" }
     : { dateStyle: "long", timeZone: "America/Toronto" };
   return new Intl.DateTimeFormat(`${lang}-CA`, opts).format(new Date(iso));
+}
+
+// "YYYY-MM" or "YYYY-MM-DD" → "August 2026" / "août 2026". Parsed as UTC so the month never shifts.
+export function formatMonthYear(value, lang) {
+  const [year, month] = value.split("-").map(Number);
+  return new Intl.DateTimeFormat(`${lang}-CA`, { month: "long", year: "numeric", timeZone: "UTC" }).format(
+    new Date(Date.UTC(year, month - 1, 1)),
+  );
 }
 
 export function formatShortDate(iso, lang) {

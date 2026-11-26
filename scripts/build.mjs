@@ -22,7 +22,8 @@ import {
   statusFor,
   summarizeProduct,
 } from "./lib/metrics.mjs";
-import { STRINGS, formatDate, formatNumber, formatPct, formatShortDate, quarterLabel } from "./lib/i18n.mjs";
+import { STRINGS, formatDate, formatMonthYear, formatNumber, formatPct, formatShortDate, quarterLabel } from "./lib/i18n.mjs";
+import { loadPractices } from "./lib/practices.mjs";
 
 const GCDS_VERSION = "0.47.0";
 const GCDS_CDN = `https://cdn.design-system.alpha.canada.ca/@cdssnc/gcds-components@${GCDS_VERSION}/dist/gcds`;
@@ -64,6 +65,7 @@ const data = Object.fromEntries(
 const trend = buildTrend(scans, productIds);
 const shared = sharedViolations(Object.fromEntries(productIds.map((id) => [id, data[id].summary])));
 const lastScanAt = scans.at(-1)?.scannedAt;
+const practices = loadPractices(productIds);
 
 // ---------- html helpers ----------
 
@@ -182,6 +184,7 @@ function layout({ lang, pageId, title, body }) {
     ["index", t.nav.overview],
     ...config.products.map((p) => [p.id, p.name[lang]]),
     ["issues", t.nav.issues],
+    ["delivery-practices", t.nav.delivery],
     ["methodology", t.nav.methodology],
   ];
   const nav = navItems
@@ -631,6 +634,96 @@ function methodologyPage(lang) {
   return layout({ lang, pageId: "methodology", title: t.methodologyTitle, body: body.value });
 }
 
+const PRACTICE_ICONS = {
+  yes: '<circle cx="12" cy="12" r="11"/><path d="M6.5 12.5l3.5 3.5 7.5-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
+  no: '<circle cx="12" cy="12" r="11"/><path d="M7 12h10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>',
+  unknown: '<circle cx="12" cy="12" r="10" fill="#fff" stroke="currentColor" stroke-width="2"/>',
+};
+
+function practiceIcon(kind) {
+  return raw(`<svg class="practice-icon practice-icon--${kind}" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">${PRACTICE_ICONS[kind]}</svg>`);
+}
+
+function practiceCell(status, lang) {
+  const t = STRINGS[lang].delivery;
+  if (status.kind === "date") {
+    return html`<td class="practice-cell"><span class="visually-hidden">${t.mostRecent} </span><time datetime="${status.date}">${formatMonthYear(status.date, lang)}</time></td>`;
+  }
+  return html`<td class="practice-cell">${practiceIcon(status.kind)}<span class="visually-hidden">${t.status[status.kind]}</span></td>`;
+}
+
+function practiceRow(practice, lang, sub = false) {
+  return html`<tr${sub ? raw(' class="practice-row--sub"') : ""}>
+    <th scope="row"><span class="practice-name">${practice.name[lang]}</span>${
+      practice.description ? html`<span class="practice-desc">${practice.description[lang]}</span>` : ""
+    }</th>
+    ${productIds.map((id) => practiceCell(practice.status[id], lang))}
+  </tr>`;
+}
+
+function deliveryPage(lang) {
+  const t = STRINGS[lang];
+  const d = t.delivery;
+
+  // Each group gets its own <tbody> so its rowgroup header only applies to its own practices.
+  const bodies = [];
+  let loose = [];
+  const flush = () => {
+    if (loose.length) bodies.push(html`<tbody>${loose}</tbody>`);
+    loose = [];
+  };
+  for (const item of practices) {
+    if (!item.practices) {
+      loose.push(practiceRow(item, lang));
+      continue;
+    }
+    flush();
+    bodies.push(html`<tbody>
+      <tr class="practice-group">
+        <th scope="rowgroup" colspan="${productIds.length + 1}"><span class="practice-name">${item.name[lang]}</span>${
+          item.description ? html`<span class="practice-desc">${item.description[lang]}</span>` : ""
+        }</th>
+      </tr>
+      ${item.practices.map((p) => practiceRow(p, lang, true))}
+    </tbody>`);
+  }
+  flush();
+
+  const legendItems = ["yes", "no", "unknown"].map((kind) => html`<li>${practiceIcon(kind)}${d.status[kind]}</li>`);
+
+  const body = html`
+    <gcds-heading tag="h1">${d.title}</gcds-heading>
+    <gcds-text>${d.intro}</gcds-text>
+
+    <div class="delivery-panel">
+      <h2 class="delivery-panel__title">${d.panelTitle}</h2>
+      <p>${d.panelText}</p>
+    </div>
+
+    <section aria-labelledby="legend-heading" class="practice-legend">
+      <h2 id="legend-heading" class="practice-legend__title">${d.legend}</h2>
+      <ul>
+        ${legendItems}
+        <li><span class="practice-legend__date">${d.dateLegend}</span>${d.dateLegendText}</li>
+      </ul>
+    </section>
+
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="practices-caption">
+      <table class="practices">
+        <caption id="practices-caption">${d.caption}</caption>
+        <thead><tr>
+          <th scope="col">${d.practiceCol}</th>
+          ${config.products.map((p) => html`<th scope="col" class="practice-cell">${productLink(p, lang)}</th>`)}
+        </tr></thead>
+        ${bodies}
+      </table>
+    </div>
+
+    <p class="muted">${d.note}</p>
+  `;
+  return layout({ lang, pageId: "delivery-practices", title: d.title, body: body.value });
+}
+
 function languageSelectPage() {
   return `<!doctype html>
 <html lang="en">
@@ -672,6 +765,7 @@ for (const lang of LANGS) {
   write(`${lang}/index.html`, overviewPage(lang));
   for (const id of productIds) write(`${lang}/${pageFile(id)}`, productPage(lang, id));
   write(`${lang}/issues.html`, issuesPage(lang));
+  write(`${lang}/delivery-practices.html`, deliveryPage(lang));
   write(`${lang}/methodology.html`, methodologyPage(lang));
 }
 

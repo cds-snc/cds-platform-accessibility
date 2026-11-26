@@ -1,0 +1,98 @@
+{
+  "practices": [
+    {
+      "id": "team-makeup",
+      "name": { "en": "Team makeup", "fr": "Composition de l'équipe" },
+      "description": { "en": "Design experts on all teams.", "fr": "Des spécialistes du design dans toutes les équipes." },
+      "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+    },
+    {
+      "id": "planning",
+      "name": { "en": "Planning", "fr": "Planification" },
+      "description": {
+        "en": "Plan and define work with accessibility in mind.",
+        "fr": "Planifier et définir le travail en tenant compte de l'accessibilité."
+      },
+      "practices": [
+        {
+          "id": "kick-off",
+          "name": { "en": "Kick off (brainstorm)", "fr": "Lancement (remue-méninges)" },
+          "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+        },
+        {
+          "id": "requirements",
+          "name": { "en": "Requirements (collaboration)", "fr": "Exigences (collaboration)" },
+          "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": { "en": "Design process", "fr": "Processus de conception" },
+      "description": {
+        "en": "Design accessible and inclusive experiences.",
+        "fr": "Concevoir des expériences accessibles et inclusives."
+      },
+      "practices": [
+        {
+          "id": "design-checks",
+          "name": {
+            "en": "Visual and interaction accessibility checks",
+            "fr": "Vérifications de l'accessibilité visuelle et des interactions"
+          },
+          "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "name": { "en": "Implementation", "fr": "Mise en œuvre" },
+      "description": {
+        "en": "Build and integrate accessibility requirements.",
+        "fr": "Développer et intégrer les exigences d'accessibilité."
+      },
+      "practices": [
+        {
+          "id": "development-checks",
+          "name": { "en": "Development and automated checks", "fr": "Développement et vérifications automatisées" },
+          "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": { "en": "Testing", "fr": "Tests" },
+      "description": { "en": "Identify and validate accessibility.", "fr": "Repérer et valider les problèmes d'accessibilité." },
+      "practices": [
+        {
+          "id": "automated-testing",
+          "name": { "en": "Automated accessibility testing (axe, Cypress)", "fr": "Tests d'accessibilité automatisés (axe, Cypress)" },
+          "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+        },
+        {
+          "id": "fable-testing",
+          "name": {
+            "en": "Fable testing with people who have accessibility needs",
+            "fr": "Tests Fable avec des personnes ayant des besoins en matière d'accessibilité"
+          },
+          "status": { "design-system": "2026-08", "forms": "2026-09", "notify": "2026-04" }
+        }
+      ]
+    },
+    {
+      "id": "third-party-audit",
+      "name": { "en": "Bi-annual accessibility audits from a third party", "fr": "Audits d'accessibilité semestriels par un tiers" },
+      "status": { "design-system": "2026-03", "forms": "2026-01", "notify": "2025-08" }
+    },
+    {
+      "id": "research",
+      "name": { "en": "Research and iteration", "fr": "Recherche et itération" },
+      "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+    },
+    {
+      "id": "usability-testing",
+      "name": { "en": "Usability testing", "fr": "Tests d'utilisabilité" },
+      "status": { "design-system": "yes", "forms": "yes", "notify": "yes" }
+    }
+  ]
+}
